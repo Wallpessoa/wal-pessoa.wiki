@@ -3,32 +3,33 @@
 Plenejamento do  projeto de controle de chaves
 ## Escopo do Projeto
 
-Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento das chaves dos laboratorios de informatica.
+Q projeto tem como finalidade suprir a necessidade de controle e gerenciamento das chaves dos laboratorios de informatica.
+
  # Posição
 ## Oportunidade de Negócios
 
+O projeto visa solucionar o problema por meio da informatização do sistema para o controle e monitoramento das cheves. 
 
-Nosso projeto visa solucionar este problema por meio da informatização do sistema de identificação dos alunos e notificação dos pais.
 ## Instrução do problema
-|O problema seria|a dificuldade no controle das informações quanto à vida acadêmica dos alunos|
+|O problema seria|Dificuldade de controlar entrega/posse das chaves|
 |----------------|----------------------------------------------------------------------------|
-|que afeta| a diretoria, professores, alunos e responsáveis|
-|cujo impacto é| evasão escolar, falta de controle dos responsáveis e da direção|
-|e uma boa solução seria| um controle informatizado da vida acadêmica dos alunos com maior integração dos responsáveis.|
+|que afeta|Servidores e alunos|
+|cujo impacto é|a limpesa dos laboratorios,aulas|
+|e uma boa solução seria| uma aplicação web para cadastro das entregas das chaves|
 # Instrução de posição do produto
 |Para|o corpo docente e responsáveis|
 |----|------------------------------|
-|que|necessitam de uma ferramenta para o controle da vida acadêmica dos alunos|
-|o(a)|Escola X é uma aplicação web|
-|que|faz o controle e informatiza a vida acadêmica dos alunos mantendo os responsáveis cientes e aumentando o controle da direção|
-|diferente do|método tradicional feito manualmente e do aplicativo Acadêmico Total Pais e Filhos|
-|nosso produto|é um alternativa gratuita e funcional para o problema existente.|
+|que|necessitam de uma ferramenta para o controle da demandas de usos das chaves|
+|o(a)|uma aplicação web|
+|que|fazer o controle atraves de uma aplicação web|
+|diferente do|forma como é feito o controle através de uma autorização|
+|nosso produto|é uma solução informatizada do problema|
 # Descrições da parte interessada
 |Nome|Descrição|Responsabilidade|
 |----|---------|----------------|
-|Equipe de desenvolvimento|Estudantes da Universidade de Brasília da disciplina de MDS.|Desenvolver e Implementar o software.|
-|Equipe de Gestão de Projeto|Estudantes da Universidade de Brasília da disciplina de GPP.|Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.|
-|Clientes|Centro de Ensino Médio 01 do Gama.|Disponibilizar informações sobre os aluno|
+|Equipe de desenvolvimento|Estudantes do IFPI Campus angical do Piaui.|Desenvolver e Implementar o software.|
+|Equipe de Gestão de Projeto|servidores e alunos.|Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.|
+|Clientes|Tec em Informatica modulo 3|Disponibilizar informações sobre a posse das chaves|
 # Principais necessidades da parte interessada
 |Necessidade|Prioridade|Interesses|Solução atual|Solução|proposta|
 |-----------|----------|----------|-------------|-------|--------|
