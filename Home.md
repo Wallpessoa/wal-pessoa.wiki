@@ -14,7 +14,7 @@ O projeto visa solucionar o problema por meio da informatização do sistema par
 |O problema seria|Dificuldade de controlar entrega/posse das chaves|
 |----------------|----------------------------------------------------------------------------|
 |que afeta|Servidores e alunos|
-|cujo impacto é|a limpesa dos laboratorios,aulas|
+|cujo impacto é|a limpeza dos laboratorios,aulas|
 |e uma boa solução seria| uma aplicação web para cadastro das entregas das chaves|
 # Instrução de posição do produto
 |Para|o corpo docente e responsáveis|
